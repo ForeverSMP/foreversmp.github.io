@@ -1,7 +1,15 @@
 {
-    "generatedAt": "2026-11-17T03:49:30.952Z",
-    "videoCount": 1300,
+    "generatedAt": "2026-11-22T18:32:09.212Z",
+    "videoCount": 1301,
     "videos": [
+        {
+            "videoId": "EP91duYCsXU",
+            "title": "Tribal is My New Favorite Minecraft Theme!",
+            "channelName": "CoolingMystery",
+            "channelId": "UCbOC_8viIkOd8shtLPpzvDA",
+            "publishedAt": "2026-11-22T17:10:04Z",
+            "thumbnail": "https://i.ytimg.com/vi/EP91duYCsXU/hqdefault.jpg"
+        },
         {
             "videoId": "ITZsiKzguAg",
             "title": "I Built a Factory... Then Sent It to WAR! | The Factory Must Fall",
