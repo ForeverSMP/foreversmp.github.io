@@ -1,7 +1,15 @@
 {
-    "generatedAt": "2026-12-30T00:35:05.099Z",
+    "generatedAt": "2026-12-30T16:03:05.415Z",
     "videoCount": 1302,
     "videos": [
+        {
+            "videoId": "mdAYhruDFZU",
+            "title": "Making an Ice Factory!",
+            "channelName": "TheRaidingViking",
+            "channelId": "UCvhtHMbXv9S0cvdyve7NnKA",
+            "publishedAt": "2026-12-30T12:00:44Z",
+            "thumbnail": "https://i.ytimg.com/vi/mdAYhruDFZU/hqdefault.jpg?v=6b34b872"
+        },
         {
             "videoId": "FCOXx-pfjZg",
             "title": "Making an Ice Factory!",
@@ -4041,14 +4049,6 @@
             "channelId": "UCPkLG5BwZZDM1iWnYwJtOIw",
             "publishedAt": "2024-07-13T17:00:06Z",
             "thumbnail": "https://i.ytimg.com/vi/9c748nL7wpM/hqdefault.jpg"
-        },
-        {
-            "videoId": "6cCpheR-ovg",
-            "title": "Minecraft pro plays Enshrouded! Ep 00!",
-            "channelName": "TheRaidingViking",
-            "channelId": "UCvhtHMbXv9S0cvdyve7NnKA",
-            "publishedAt": "2024-07-13T08:13:04Z",
-            "thumbnail": "https://i.ytimg.com/vi/6cCpheR-ovg/hqdefault.jpg"
         },
         {
             "videoId": "qtSJqkRS6R8",
