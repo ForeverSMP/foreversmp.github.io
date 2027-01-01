@@ -1,7 +1,15 @@
 {
-    "generatedAt": "2026-12-30T22:03:11.696Z",
+    "generatedAt": "2027-01-01T16:38:57.356Z",
     "videoCount": 1302,
     "videos": [
+        {
+            "videoId": "JJJjSUj2HSA",
+            "title": "I'm Doing YouTube Differently This Year",
+            "channelName": "Deathdealer",
+            "channelId": "UCfSOL-2WVjtCo2BSlemAQWg",
+            "publishedAt": "2027-01-01T16:30:19Z",
+            "thumbnail": "https://i.ytimg.com/vi/JJJjSUj2HSA/hqdefault.jpg"
+        },
         {
             "videoId": "mdAYhruDFZU",
             "title": "Making an Ice Factory!",
@@ -10161,14 +10169,6 @@
             "channelId": "UCyztb52Bcw_GeKGEq5vSkuQ",
             "publishedAt": "2020-08-04T13:46:06Z",
             "thumbnail": "https://i.ytimg.com/vi/scdV-ZPfxKk/hqdefault.jpg"
-        },
-        {
-            "videoId": "g9VZotKALCI",
-            "title": "AutoCraft - TNT Tree Farm (Minecraft 1.16 Survival Multiplayer Ep 16)",
-            "channelName": "Deathdealer",
-            "channelId": "UCfSOL-2WVjtCo2BSlemAQWg",
-            "publishedAt": "2020-08-02T18:00:05Z",
-            "thumbnail": "https://i.ytimg.com/vi/g9VZotKALCI/hqdefault.jpg"
         },
         {
             "videoId": "vHjNzsvM7MQ",
